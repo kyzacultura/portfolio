@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kryza Anne Cultura - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      background: #fdfdfd;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      color: white;
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1rem;
+      border: 4px solid white;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    .resume-btn {
+      background: white;
+      color: #0077b6;
+      padding: 0.7rem 1.5rem;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .resume-btn:hover {
+      background: #0077b6;
+      color: white;
+    }
+
+    main {
+      width: 90%;
+      max-width: 1000px;
+      margin: 2rem auto;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    section h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: #0077b6;
+      border-bottom: 2px solid #0077b6;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 1rem;
+    }
+
+    ul li::before {
+      content: "•";
+      color: #0077b6;
+      margin-right: 0.5rem;
+    }
+
+    .skills ul, .education ul, .roles ul {
+      padding-left: 1.5rem;
+    }
+
+    .hobbies, .projects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .hobbies div, .projects div {
+      flex: 1 1 200px;
+      text-align: center;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 1rem;
+      transition: transform 0.3s;
+    }
+
+    .hobbies div:hover, .projects div:hover {
+      transform: translateY(-5px);
+    }
+
+    .hobbies img, .projects img {
+      width: 100%;
+      border-radius: 10px;
+      height: 150px;
+      object-fit: cover;
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+      background: #0077b6;
+      color: white;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+      section h2 {
+        font-size: 1.3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Hero -->
+  <header>
+    <img src="image/grad.jpeg" alt="Profile Picture">
+    <h1>Kryza Anne Gaza Cultura</h1>
+    <p>Bachelor of Science in Information Technology</p>
+    <a href="resume.pdf" class="resume-btn" download>Resume</a>
+  </header>
+
+  <main>
+    <!-- About -->
+    <section class="about">
+      <h2>Introduction</h2>
+      <p>I am a 19-year-old second-year college student currently taking up Bachelor of Science in Information Technology under the Department of Information and Communications Technology at Batanes State College, Basco, Batanes. I aspire to hold a degree under this program and apply to the real world of workplace all the knowledge and skills I'll learn on all the courses covered.</p>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Written Communication</li>
+        <li>Resourceful</li>
+        <li>Problem Solving</li>
+        <li>Creative</li>
+        <li>Adaptability</li>
+        <li>Literate</li>
+      </ul>
+    </section>
+
+    <!-- Roles -->
+    <section class="roles">
+      <h2>Extra Curricular Roles</h2>
+      <ul>
+        <li>Supreme Student Council Officer</li>
+        <li>Chairperson, Committee on Environment and Natural Resources</li>
+      </ul>
+    </section>
+
+    <!-- Education -->
+    <section class="education">
+      <h2>Education</h2>
+      <ul>
+        <li>Mayan Elementary School (2010-2017)</li>
+        <li>Itbayat National Agricultural High School (2017-2023)</li>
+        <li>Batanes State College (2023-present)</li>
+      </ul>
+    </section>
+
+
+    <!-- Projects -->
+    <section class="projects">
+      <h2>Projects</h2>
+      <div>
+        <img src="image/mirror.jpg" alt="Project 1">
+      </div>
+      <div>
+        <img src="image/reflection.jpg" alt="Project 2">
+      </div>
+      <div>
+        <img src="image/clone.jpg" alt="Project 3">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Kryza Anne Gaza Cultura | Portfolio</p>
+  </footer>
+</body>
+</html>
